@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "sessioncecrypt",
+        "uuid": 1659492,
+        "checksum": "9rvn6d"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
